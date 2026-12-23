@@ -1,8 +1,0 @@
-disease,pairs,max_abs_r,significant
-Ankylosing Spondylitis,55,0.056658656524881994,0
-Normal,66,0.11643700963503249,0
-Psoriatic Arthritis,66,0.0718250393068151,0
-Reactive Arthritis,55,0.12683124492499637,0
-Rheumatoid Arthritis,66,0.06009521876288604,0
-Sjögren's Syndrome,36,0.075082729808893,0
-Systemic Lupus Erythematosus,36,0.11244023526274399,0
