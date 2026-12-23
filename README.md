@@ -14,7 +14,7 @@ Do routine laboratory tests in the RA records of a public dataset define reprodu
 ## Repository contents
 - `RA_Unsupervised_Analysis_final.ipynb`: all analyses
 - `results/`: tables and figures produced by the notebook
-- `Paper/`: report source (`main.docx`),and figures
+- `Paper/`: report source (`main copy.docx`),and figures
 - `requirements.txt`: library versions
 
 ## Data
