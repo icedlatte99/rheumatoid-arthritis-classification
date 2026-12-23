@@ -1,0 +1,8 @@
+Variable,Observed,Missing,Missing (%),Most common,Most common (%)
+Gender,2848,0,0.0,Male,50.98
+HLA-B27,2379,469,16.47,Negative,50.32
+ANA,1982,866,30.41,Positive,50.55
+Anti-Ro,2168,680,23.88,Negative,51.06
+Anti-La,2103,745,26.16,Positive,51.93
+Anti-dsDNA,1743,1105,38.8,Negative,50.49
+Anti-Sm,1602,1246,43.75,Negative,51.25
