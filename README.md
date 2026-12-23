@@ -1,6 +1,6 @@
 # Testing for patient subgroups in rheumatoid arthritis laboratory data
 
-A clustering study and dataset audit of rheumatoid arthritis (RA). Yusur Ali Alwash. COMP6601 final project, Department of Computer Science, Sultan Qaboos University. Release `v1.0` matches the submitted report.
+A clustering study and dataset audit of rheumatoid arthritis (RA). Yusur Ali Alwash. COMP6601 final project, Department of Computer Science, Sultan Qaboos University.
 
 ## Research question
 Do routine laboratory tests in the RA records of a public dataset define reproducible patient subgroups, and if not, is the reason methodological or a property of the data?
