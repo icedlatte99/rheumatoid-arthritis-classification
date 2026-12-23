@@ -35,7 +35,7 @@ Mahdi, Jahani and Abd (2025), *Diagnosis of rheumatic and autoimmune diseases da
 | Table 5 | `results/audit_models.csv`, `audit_shuffle_difference.csv` | 16 |
 | Table 6 | `results/audit_joint_structure.csv` | 16 |
 | Fig. 1 | `results/fig_audit_ranges.png` | 16 |
-| Fig. 2 | pipeline diagram drawn for the manuscript (`Paper/main.docx`) | - |
+| Fig. 2 | pipeline diagram drawn for the manuscript (`Paper/main copy.docx`) | - |
 | Fig. 3 | `results/fig_null.png` | 13 |
 | Fig. 4 | `results/fig_positive_control.png` | 14 |
 | Table A1 | `results/imputation_numeric.csv` | 5 |
